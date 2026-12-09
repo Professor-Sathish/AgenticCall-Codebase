@@ -1,8 +1,0 @@
-case_id,split,ground_truth,decision,risk_score,alert,duration_s,generator_stack,rtc_condition,primary_evidence,outcome
-AC-C-014,clean,human,human,0.08,no,32,,"PCM, clean","Natural turn-taking, stable identity",correctly accepted
-AC-A-037,clean,ai_agent,ai_agent,0.93,yes,28,GPT + ElevenLabs + HeyGen + P-07,"PCM, clean","Voice artifacts, delayed response",correctly rejected
-AC-A-052,clean,ai_agent,ai_agent,0.81,yes,41,GPT + XTTS-v2 + D-ID + P-12,"PCM, clean","Weak grounding, unnatural interruptions",correctly rejected
-AC-H-089,rtc,human,ai_agent,0.74,yes,36,,"Opus 16 kbps, 5% loss, 20 ms jitter","Packet loss, low-light video",false positive
-AC-A-076,unseen_agent,ai_agent,human,0.29,no,47,Unseen agent + unseen voice + unseen avatar + P-29,"Opus 24 kbps, 2% loss, 10 ms jitter","High-quality cloned voice, human-like behaviour",false negative
-AC-A-118,rtc,ai_agent,ai_agent,0.87,yes,25,GPT + XTTS-v2 + HeyGen + P-07,"Opus 8 kbps, 10% loss, 40 ms jitter","Voice artifacts, delayed response",correctly rejected
-AC-H-131,unseen_agent,human,human,0.16,no,52,,"Opus 24 kbps, 2% loss, 10 ms jitter","Stable identity, natural timing",correctly accepted

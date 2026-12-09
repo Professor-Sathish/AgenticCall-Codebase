@@ -1,9 +1,0 @@
-configuration,hardware,precision,params_m,window_s,inference_ms,p95_latency_ms,rtf,throughput_streams,memory_gb,power_w
-Audio-only,RTX 4090,FP16,18.2,1,18,42,0.042,23,1.2,185
-Video-only,RTX 4090,FP16,32.7,1,41,96,0.096,10,2.1,205
-Full AgenticCall,RTX 4090,FP32,68.4,1,86,186,0.186,5,5.8,245
-Full AgenticCall,RTX 4090,FP16,68.4,3,92,112,0.037,27,3.1,235
-Quantized AgenticCall,RTX 4090,INT8,68.4,3,47,62,0.021,48,1.6,215
-Pruned + quantized AgenticCall,RTX 4090,INT8,24.6,3,31,44,0.015,67,0.9,205
-Full AgenticCall,Jetson Orin NX,FP16,68.4,3,168,214,0.071,14,4.2,25
-Quantized AgenticCall,Jetson Orin NX,INT8,68.4,3,104,139,0.046,21,2.4,22

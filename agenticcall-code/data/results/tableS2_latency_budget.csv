@@ -1,8 +1,0 @@
-stage,target_latency_ms
-Frame capture and buffering,10
-Face detection and alignment,25
-Visual feature extraction,35
-Audio feature extraction,15
-ASR partial transcript,30
-Multimodal fusion and GRU,25
-Calibration and decision,5

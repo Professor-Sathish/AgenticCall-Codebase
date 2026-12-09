@@ -1,9 +1,0 @@
-optimization,eer_pct,p95_latency_ms,rtf,params_m,gpu_memory_gb,eer_increase_pp
-Full FP32 model,8.6,186,0.062,68.4,5.8,
-Frame skipping every 2nd frame,9.4,132,0.044,68.4,5.8,0.8
-Frame skipping every 3rd frame,10.8,108,0.036,68.4,5.8,2.2
-Knowledge distillation,9.8,94,0.031,18.7,2.2,1.2
-FP16 quantization,8.7,112,0.037,68.4,3.1,0.1
-INT8 quantization,9.1,62,0.021,68.4,1.6,0.5
-Channel pruning + INT8,10.2,39,0.013,14.9,0.8,1.6
-Distillation + pruning + INT8,10.6,31,0.010,12.3,0.6,2.0

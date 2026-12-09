@@ -1,8 +1,0 @@
-configuration,clean_eer_pct,rtc_eer_pct,roc_auc,tpr_at_1fpr_pct,time_to_first_alert_s,params_m,p95_latency_ms,rtf
-Full AgenticCall,8.6,17.9,0.962,74.3,12.4,68.4,186,0.062
-Without audio branch,14.7,29.6,0.913,51.2,18.9,50.1,144,0.048
-Without video branch,12.8,26.4,0.927,56.7,16.2,35.7,90,0.030
-Without transcript branch,10.9,22.8,0.941,64.1,14.7,63.2,171,0.057
-Without interaction branch,12.1,24.6,0.934,59.8,21.6,64.8,174,0.058
-Without channel-aware fusion,11.3,31.8,0.938,61.5,15.8,68.4,178,0.059
-Without calibration,9.4,20.6,0.957,68.2,13.1,68.4,186,0.062

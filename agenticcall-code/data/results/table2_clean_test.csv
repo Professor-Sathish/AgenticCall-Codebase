@@ -1,9 +1,0 @@
-method,modality,eer_mean,eer_std,auc_mean,auc_std,f1_mean,f1_std,tpr_at_1fpr_mean,tpr_at_1fpr_std,p95_latency_ms,fps,rtf,gpu_memory_gb
-RawNet2,A,22.6,0.8,0.841,0.006,0.761,0.007,31.4,2.1,42,23.8,0.014,1.2
-XLS-R + classifier,A,17.8,0.6,0.889,0.005,0.818,0.006,44.7,1.9,68,14.7,0.023,1.8
-EfficientNet + temporal pooling,V,20.3,0.7,0.862,0.006,0.789,0.006,37.2,2.0,96,10.4,0.032,2.1
-Whisper + text classifier,T,27.1,0.9,0.794,0.007,0.712,0.008,22.8,2.3,115,8.7,0.038,2.6
-Audio + video late fusion,"A,V",14.9,0.5,0.911,0.004,0.846,0.005,52.6,1.7,148,6.8,0.049,3.4
-AVT late fusion,"A,V,T",13.2,0.5,0.924,0.004,0.863,0.004,58.9,1.6,171,5.8,0.057,4.1
-AgenticCall w/o channel-aware fusion,"A,V,T,I",11.3,0.4,0.938,0.004,0.881,0.004,61.5,1.5,178,5.6,0.059,5.2
-AgenticCall,"A,V,T,I",8.6,0.3,0.962,0.003,0.914,0.003,74.3,1.2,186,5.4,0.062,5.8

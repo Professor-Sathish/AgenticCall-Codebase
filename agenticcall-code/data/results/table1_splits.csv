@@ -1,6 +1,0 @@
-split,human_calls,agent_calls,total_calls,duration_h,unique_humans,unique_agent_personas,relationship
-train,480,480,960,18.4,120,24,independent
-validation,120,120,240,4.6,30,6,independent
-clean_test,120,120,240,4.6,30,6,independent
-rtc_test,120,120,240,4.6,30,6,derived_from_clean_test
-unseen_agent_test,100,100,200,3.8,25,5,independent
