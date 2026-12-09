@@ -1,0 +1,75 @@
+# AgenticCall configuration used in the paper (main paper Sections 4-6,
+# Supplementary Sections S2-S3). Values are copied from the manuscript.
+
+streaming:
+  audio_sample_rate_hz: 16000
+  video_fps: 25
+  window_s: 3            # analysis window W
+  hop_s: 1               # decision cadence H
+  latency_budget_ms: 200 # per-decision end-to-end budget
+
+audio_features:
+  n_fft: 1024
+  hop_length: 160        # 10 ms
+  n_mels: 80
+  window: hann
+  log_eps: 1.0e-8
+
+video_features:
+  face_crop: [224, 224]
+  lip_crop: [112, 112]
+  frames_per_window: 3   # [I_{t-2}, I_{t-1}, I_t]; strided variant [I_{t-6}, I_{t-3}, I_t]
+
+interaction_features:
+  vector: [response_latency, overlap, silence, interruption, grounding,
+           d_response_latency, d_overlap, d_silence]
+  standardization_eps: 1.0e-6
+
+channel_vector: [bitrate, packet_loss, noise_level, noise_suppression, jitter, av_offset]
+
+model:
+  audio_encoder: self-supervised speech encoder (WavLM / XLS-R family) + temporal transformer
+  visual_encoder: EfficientNet backbone + temporal transformer (face and lip streams)
+  lip_encoder: 3D CNN + temporal transformer
+  text_encoder: sentence-transformer embedding
+  interaction_encoder: {type: GRU, layers: 2}
+  fusion: channel-conditioned gated attention
+  temporal_model: {type: GRU, layers: 2}
+
+decision:
+  smoothing_lambda: 0.6
+  alert_threshold: 0.80
+  consecutive_windows: 3
+  initial_smoothed_probability: 0.5
+  calibration: temperature_scaling
+  ece_bins: 10
+
+loss_weights:
+  lambda_sync: 0.1
+  lambda_channel: 0.2
+  lambda_cal: 0.05
+
+training:
+  optimizer: AdamW
+  learning_rate: 1.0e-4
+  weight_decay: 1.0e-2
+  batch_size: "16 calls or 64 windows"
+  epochs: "30-50 (checkpoint with lowest validation EER)"
+  scheduler: cosine_annealing
+  dropout: "0.1-0.3"
+  gradient_clipping: 1.0
+  mixed_precision: [fp16, bf16]
+  seeds: [0, 1, 2, 3, 4]
+
+optimization:
+  distillation: {temperature: 4, alpha: 0.7}
+  quantization: [fp32, fp16, int8]
+  pruning: l1_channel_norm
+  runtimes: [onnxruntime, tensorrt]
+
+statistics:
+  bootstrap_resamples: 5000
+  permutation_resamples: 10000
+  confidence_level: 0.95
+  multiple_comparison: holm_bonferroni
+  low_fpr_operating_point: 0.01

@@ -1,0 +1,3 @@
+hardware,precision,batch_size,p50_latency_ms,p95_latency_ms,power_w,memory_gb
+Intel Core i7 CPU,FP32,1,482,611,45,6.8
+Intel Core i7 CPU,INT8,1,268,339,42,3.9

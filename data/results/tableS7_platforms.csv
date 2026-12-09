@@ -1,0 +1,7 @@
+platform,codec,bitrate_kbps,packet_loss_pct,jitter_ms,eer_pct,p95_latency_ms,rtf
+Clean local recording,PCM,,0,0,8.6,186,0.062
+Zoom-like setting,Opus,32,0,10,11.2,191,0.064
+Zoom-like setting,Opus,16,2,20,14.2,198,0.066
+Teams-like setting,Opus,16,5,30,18.7,205,0.068
+Mobile network,Opus,8,10,40,26.3,224,0.075
+Unseen platform,AMR-WB,12.2,5,25,21.5,212,0.071

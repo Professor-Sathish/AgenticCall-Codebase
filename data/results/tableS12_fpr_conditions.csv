@@ -1,0 +1,7 @@
+condition,human_samples,agent_samples,false_positives,fpr_pct,fpr_ci_low,fpr_ci_high,tpr_pct,tpr_ci_low,tpr_ci_high,fpr_disparity_pp
+Overall,1200,1200,38,3.2,2.2,4.3,91.4,89.5,93.1,
+Low-bandwidth mobile,300,300,19,6.3,3.9,9.4,86.7,82.3,90.4,3.1
+Noisy environment,300,300,14,4.7,2.6,7.4,89.2,85.3,92.4,1.5
+Low-light video,300,300,11,3.7,1.9,6.2,90.1,86.4,93.1,0.5
+Low-resolution video,300,300,13,4.3,2.4,6.9,89.6,85.9,92.6,1.1
+Audio-video offset (80 ms),300,300,16,5.3,3.1,8.2,88.9,85.1,92.0,2.1

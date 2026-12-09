@@ -1,0 +1,6 @@
+metric,direction,baseline_mean,baseline_std,agenticcall_mean,agenticcall_std,difference,ci95_low,ci95_high,p_value
+eer_pct,lower_is_better,13.20,0.5,8.60,0.3,-4.60,-6.20,-3.10,<0.001
+roc_auc,higher_is_better,0.924,0.004,0.962,0.003,0.038,0.021,0.054,<0.001
+f1,higher_is_better,0.863,0.004,0.914,0.003,0.051,0.028,0.067,<0.001
+tpr_at_1fpr_pct,higher_is_better,58.9,1.6,74.3,1.2,15.4,9.8,21.1,<0.001
+time_to_first_alert_s,lower_is_better,18.7,0.8,12.4,0.6,-6.3,-8.8,-3.9,<0.001
